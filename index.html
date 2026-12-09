@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore Maharashtra: a responsive travel guide to hill stations, caves, forts and beaches.">
+  <title>Explore Maharashtra | Travel Guide</title>
+  <script>document.documentElement.classList.add('js')</script>
+  <meta name="theme-color" content="#0b3c49">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ccircle cx=%2750%27 cy=%2750%27 r=%2750%27 fill=%27%23f59e0b%27/%3E%3Ctext x=%2750%27 y=%2767%27 font-size=%2755%27 text-anchor=%27middle%27%3E%E2%98%80%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header" id="top">
+    <button class="hamburger" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="sidebar"><span></span><span></span><span></span></button>
+    <a class="brand" href="#top"><span class="logo">&#9728;</span><h1>Explore <em>Maharashtra</em></h1></a>
+  </header>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="sidebar" id="sidebar" aria-label="Sections">
+    <nav>
+      <a href="#all" class="active"><i>&#127968;</i><span>All</span></a>
+      <a href="#c1"><i>&#127748;</i><span>Highlights</span></a>
+      <a href="#c2"><i>&#128214;</i><span>About</span></a>
+      <a href="#c3"><i>&#128506;</i><span>Places</span></a>
+      <a href="#c4"><i>&#128161;</i><span>Tips</span></a>
+      <a href="#c5"><i>&#127782;</i><span>Seasons</span></a>
+      <a href="#c6"><i>&#127835;</i><span>Food</span></a>
+    </nav>
+  </aside>
+
+  <main class="grid">
+    <!-- Container 1: hero carousel (add photos to /images to overlay the artwork) -->
+    <section class="card c1 slider reveal" id="c1" data-auto="5000" aria-label="Highlights carousel">
+      <div class="viewport"><div class="track">
+        <article class="slide s-hill active" style="--a:#0f766e;--b:#14b8a6" data-wiki="Lonavala|Khandala|Bhushi Dam" data-local="images/lonavala.jpg">
+          <div class="txt"><small>Hill station</small><h2>Lonavala &amp; Khandala</h2><p>Misty ridges, waterfalls and chikki, all within reach of Mumbai and Pune.</p></div>
+        </article>
+        <article class="slide s-cave" style="--a:#92400e;--b:#f59e0b" data-wiki="Kailasa Temple, Ellora|Ellora Caves|Ajanta Caves" data-local="images/ellora.jpg">
+          <div class="txt"><small>World heritage</small><h2>Ajanta &amp; Ellora Caves</h2><p>Rock-cut temples and monasteries carved into the hillsides near Aurangabad.</p></div>
+        </article>
+        <article class="slide s-sea" style="--a:#1e3a8a;--b:#38bdf8" data-wiki="Ganpatipule|Konkan|Ratnagiri" data-local="images/konkan.jpg">
+          <div class="txt"><small>Konkan coast</small><h2>Beaches of the Konkan</h2><p>Quiet sands, coconut groves and fresh seafood along the Arabian Sea.</p></div>
+        </article>
+      </div></div>
+      <div class="controls"><div class="dots"></div><div class="progress"><i></i></div></div>
+    </section>
+
+    <!-- Container 2: text block -->
+    <section class="card c2 reveal" id="c2">
+      <span class="badge">About</span>
+      <h2>One state, a hundred journeys</h2>
+      <p>Maharashtra brings together hill stations, ancient caves, hilltop forts and a long coastline. Pick a season, pick a region, and start exploring.</p>
+      <ul class="facts"><li><b>3</b> regions</li><li><b>6</b> must-sees</li><li><b>1</b> great trip</li></ul>
+    </section>
+
+    <!-- Container 3: places slider with arrows -->
+    <section class="card c3 slider reveal" id="c3" aria-label="Places">
+      <h2>Places to visit</h2>
+      <div class="row">
+        <button class="arrow prev" aria-label="Previous place">&#8592;</button>
+        <div class="viewport"><div class="track">
+          <div class="place" style="--c:#0f766e" data-wiki="Mahabaleshwar" data-local="images/mahabaleshwar.jpg"><span class="emo">&#127956;</span><h3>Mahabaleshwar</h3><p>Viewpoints, Venna Lake and fresh strawberries.</p><em>Hill station</em></div>
+          <div class="place" style="--c:#7c3aed" data-wiki="Trimbakeshwar Shiva Temple" data-local="images/nashik.jpg"><span class="emo">&#127863;</span><h3>Nashik</h3><p>Godavari ghats, temples and vineyards.</p><em>Culture &amp; wine</em></div>
+          <div class="place" style="--c:#b45309" data-wiki="Mahalakshmi Temple, Kolhapur" data-local="images/kolhapur.jpg"><span class="emo">&#127984;</span><h3>Kolhapur</h3><p>Mahalakshmi temple, Rankala Lake and spicy misal.</p><em>Heritage</em></div>
+          <div class="place" style="--c:#1d4ed8" data-wiki="Ganpatipule" data-local="images/ganpatipule.jpg"><span class="emo">&#127958;</span><h3>Ganpatipule</h3><p>A calm beach beside a seaside temple.</p><em>Beach</em></div>
+        </div></div>
+        <button class="arrow next" aria-label="Next place">&#8594;</button>
+      </div>
+    </section>
+
+    <!-- Container 4: static content -->
+    <section class="card c4 reveal" id="c4">
+      <span class="badge">Plan ahead</span>
+      <h2>Quick travel tips</h2>
+      <ul class="tips">
+        <li><b>Best time</b> October to February for pleasant weather.</li>
+        <li><b>Waterfalls</b> June to September, but roads can be slippery.</li>
+        <li><b>Summer</b> Inland areas get hot, so prefer hills or the coast.</li>
+        <li><b>Pack</b> Light cottons, a rain jacket and comfortable shoes.</li>
+      </ul>
+    </section>
+
+    <!-- Container 5: buttons A and B -->
+    <section class="card c5 reveal" id="c5">
+      <div class="tabs" role="tablist"><button class="active" data-t="A" role="tab">A &middot; Monsoon</button><button data-t="B" role="tab">B &middot; Winter</button></div>
+      <div class="season-img" id="c5img" data-wiki="Malshej Ghat|Bhandardara|Lonavala|Western Ghats" data-local="images/monsoon.jpg"></div>
+      <div class="panel" id="panel" aria-live="polite">
+        <h2 id="c5title">Green hills &amp; waterfalls</h2>
+        <p id="c5text">The Sahyadri range turns lush and misty from June to September.</p>
+        <div class="chips" id="c5chips"><span>Lonavala</span><span>Malshej Ghat</span><span>Bhandardara</span></div>
+      </div>
+    </section>
+
+    <!-- Container 6: food slider -->
+    <section class="card c6 slider reveal" id="c6" aria-label="Local food">
+      <h2>Taste of Maharashtra</h2>
+      <div class="row">
+        <button class="arrow prev" aria-label="Previous dish">&#8592;</button>
+        <div class="viewport"><div class="track">
+          <div class="dish d1" data-wiki="Misal pav" data-local="images/misal.jpg"><span>&#127836;</span><h3>Misal Pav</h3><p>Spicy sprout curry with soft pav.</p></div>
+          <div class="dish d2" data-wiki="Vada pav" data-local="images/vadapav.jpg"><span>&#127828;</span><h3>Vada Pav</h3><p>Mumbai's favourite street snack.</p></div>
+          <div class="dish d3" data-wiki="Puran poli" data-local="images/puranpoli.jpg"><span>&#127842;</span><h3>Puran Poli</h3><p>Sweet flatbread, loved at festivals.</p></div>
+        </div></div>
+        <button class="arrow next" aria-label="Next dish">&#8594;</button>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">Explore Maharashtra &middot; Travel guide</footer>
+  <script src="script.js"></script>
+</body>
+</html>
